@@ -165,6 +165,13 @@
       "binary": false
     },
     {
+      "file": "projects/ams-asm/assets/render/gimbal-handheld-corner-studio.webp",
+      "bytes": 66762,
+      "sourceSha256": "98210d4382b951d3ba27a6f3fbf39a562537461078fd806a60b26ce9bca814c1",
+      "publishedSha256": "98210d4382b951d3ba27a6f3fbf39a562537461078fd806a60b26ce9bca814c1",
+      "binary": true
+    },
+    {
       "file": "projects/ams-asm/assets/render/hero-desert-wide.webp",
       "bytes": 1043598,
       "sourceSha256": "7b2c23d7a7a97e91145e2fe78d5f357e16de5efdac650c15ba8d4d6359421325",
@@ -186,10 +193,17 @@
       "binary": true
     },
     {
+      "file": "projects/ams-asm/assets/render/yuntong-05-07-soft-studio.webp",
+      "bytes": 67694,
+      "sourceSha256": "afac07a987364636c7dada850c6cf271ad7c6743e665032ac76398191369a0e2",
+      "publishedSha256": "afac07a987364636c7dada850c6cf271ad7c6743e665032ac76398191369a0e2",
+      "binary": true
+    },
+    {
       "file": "projects/ams-asm/manifest.json",
-      "bytes": 114452,
-      "sourceSha256": "d5c2d47c7ab4e77bc18066a246f22ea0026691ea8c5bb46fe459ffafc624df21",
-      "publishedSha256": "a54dce50e28d4e554d55c4ae5f0e9214e77e9884b736c78b67ec4e71ed9bba4c",
+      "bytes": 116864,
+      "sourceSha256": "46c3a6fc8b3c6afe594737ecdc3ab40105af9bc84ca424d65ff0efe794ad3472",
+      "publishedSha256": "46c3a6fc8b3c6afe594737ecdc3ab40105af9bc84ca424d65ff0efe794ad3472",
       "binary": false
     },
     {
@@ -197,6 +211,13 @@
       "bytes": 1272,
       "sourceSha256": "401d27f33997a503b251786df202b9e2a0f3a3039330f114f7c35d028cbdd763",
       "publishedSha256": "69516d826a0373ceb4247331bfee0ecdd7b219435ed1fd095a54a0f71b781b97",
+      "binary": false
+    },
+    {
+      "file": "renders.html",
+      "bytes": 5333,
+      "sourceSha256": "43e2fc0a752813096956aa0241229085b8a676884b47fdd8879a0a42f940b3ad",
+      "publishedSha256": "43e2fc0a752813096956aa0241229085b8a676884b47fdd8879a0a42f940b3ad",
       "binary": false
     },
     {
@@ -209,5 +230,14 @@
   ],
   "extraFiles": [
     ".nojekyll"
-  ]
+  ],
+  "mediaRevision": {
+    "date": "2026-12-09",
+    "releaseTag": "studio-renders-2026-12-09",
+    "galleryIds": [
+      "gimbal-handheld-corner",
+      "aircraft-soft-studio"
+    ],
+    "releaseManifestUrl": "https://github.com/66wyx/yuntong-roadshow/releases/download/studio-renders-2026-12-09/asset-manifest.json"
+  }
 }

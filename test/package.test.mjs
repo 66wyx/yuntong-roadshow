@@ -45,7 +45,7 @@ test('Vite dynamic preload URLs use the project prefix instead of the account ro
 test('the published runtime has exactly the reviewed files and SHA-256 values', async () => {
   const files = (await listFiles(site)).map((file) => path.relative(site, file).split(path.sep).join('/')).sort();
   assert.deepEqual(files, [...inventory.runtimeFiles.map((entry) => entry.file), ...inventory.extraFiles].sort());
-  assert.equal(files.length, 29);
+  assert.equal(files.length, 32);
   let bytes = 0;
   for (const record of inventory.runtimeFiles) {
     assert.ok(!record.file.startsWith('/') && !record.file.split('/').includes('..'));
@@ -98,6 +98,14 @@ test('runtime JSON URLs resolve to actual files and evidence remains a concept',
   assert.equal(manifest.chapters.length, 9);
   assert.equal(manifest.clusters.length, 15);
   assert.equal(manifest.brand.themeId, 'monochrome-product');
+  const gallery = manifest.chapters.find((chapter) => chapter.id === 'reveal');
+  assert.equal(gallery.gallery.length, 4);
+  assert.equal(gallery.galleryDefaultId, 'gimbal-handheld-corner');
+  for (const id of ['gimbal-handheld-corner', 'aircraft-soft-studio']) {
+    const item = gallery.gallery.find((entry) => entry.id === id);
+    assert.equal(item.kind, 'blender-render');
+    assert.ok(item.source.url.startsWith('https://66wyx.github.io/yuntong-roadshow/renders.html#'));
+  }
   assert.equal(manifest.assets.source, undefined);
   assert.equal(manifest.assets.campusSource, undefined);
   assert.equal(inventory.evidence.formalRelease, false);

@@ -12,6 +12,17 @@ GitHub Pages 分享入口：<https://66wyx.github.io/yuntong-roadshow/>
 - 06 页按 Enter 进入产品互动，E 展开，C 全部收起；鼠标拖动 / 滚轮旋转缩放。
 - Q 进入 / 退出问答，Esc 返回；F 请求浏览器全屏。
 - 图片可打开大图，资料面板保留完整引用和概念说明。
+- 06 页“产品揭晓”增加柔光棚拍双机、云台与手持终端图库。图注可进入原图与工程下载页。
+
+## 渲染图与 Blender 工程
+
+浏览与下载：<https://66wyx.github.io/yuntong-roadshow/renders.html>。
+
+GitHub 原始资源：<https://github.com/66wyx/yuntong-roadshow/releases/tag/studio-renders-2026-12-09>。
+
+本次公开两套最终场景：云台与手持终端（终端斜靠底座右前棱角），以及五寸、七寸高速机柔光棚拍（五寸机头朝左、插口朝下，七寸采用高螺距双叶桨）。网页使用轻量 WebP 展示，Release 提供原始 3840 × 2160 PNG、题字版双机图和两份可编辑 `.blend`。Blender 工程使用 5.2.1，贴图已内嵌。
+
+资源按项目负责人本次授权上传。Release 附 `asset-manifest.json` 与 `SHA256SUMS.txt`，可核对文件大小和 SHA-256。
 
 ## 这是什么版本
 
@@ -27,9 +38,11 @@ AI 素材正式审批、实机校准和正式 release 门槛均未被本次部�
 ## 仓库边界
 
 这里只存放已审核的公开网页包、路径适配脚本、自动检查和部署配置。
-不包含原工程仓库历史、STEP、Blender / 校园原始工程、私有访谈、密钥、
+网页代码包不包含原工程仓库历史、STEP、Blender / 校园原始工程、私有访谈、密钥、
 后端、node_modules 或 source map。公开的 GLB 和其他浏览器资源可以被
 访问者保存；noindex 与 robots.txt 不是访问控制。
+
+经项目负责人授权的两份 Blender 棚拍工程通过上述 Release 独立下载，不进入 Pages 网页发布包。
 
 ```text
 site/                    # 实际发布到 Pages 的静态网站

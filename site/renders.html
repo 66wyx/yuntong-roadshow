@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f8f8f6">
+  <title>云瞳 · 渲染图与 Blender 工程</title>
+  <link rel="icon" href="/yuntong-roadshow/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; color: #151515; background: #f8f8f6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1180px; margin: auto; padding: 34px 28px 60px; }
+    nav { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; font-size: 15px; }
+    a { color: inherit; text-underline-offset: 4px; }
+    header { margin: 66px 0 38px; }
+    h1 { font-size: clamp(30px, 4.4vw, 48px); letter-spacing: -.04em; font-weight: 600; margin: 0 0 16px; }
+    p { color: #61615e; font-size: 16px; line-height: 1.8; }
+    h2 { font-size: 24px; line-height: 1.4; margin: 0 0 10px; font-weight: 600; }
+    section { padding: 34px 0 42px; border-top: 1px solid #d9d9d3; scroll-margin-top: 24px; }
+    section img { width: 100%; height: auto; aspect-ratio: 16/9; display: block; object-fit: contain; background: #e9e9e5; margin: 24px 0; }
+    .downloads { display: flex; gap: 12px; flex-wrap: wrap; }
+    .downloads a { display: inline-flex; align-items: center; border: 1px solid #b8b8b0; border-radius: 3px; padding: 11px 17px; text-decoration: none; font-size: 16px; min-height: 46px; }
+    .downloads a:hover { background: white; border-color: #151515; }
+    a:focus-visible { outline: 3px solid #2563eb; outline-offset: 4px; }
+    .downloads .primary { color: white; background: #151515; border-color: #151515; }
+    .downloads .primary:hover { background: #343431; }
+    .meta { font-size: 14px; margin: 16px 0 0; }
+    footer { border-top: 1px solid #d9d9d3; padding-top: 26px; }
+    @media (max-width: 560px) { main { padding: 24px 18px 40px; } header { margin-top: 44px; } .downloads { flex-direction: column; } .downloads a { justify-content: center; } }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="项目导航">
+    <a href="/yuntong-roadshow/">返回云瞳互动路演</a>
+    <a href="https://github.com/66wyx/yuntong-roadshow/releases/tag/studio-renders-2026-12-09">GitHub 完整资源包</a>
+  </nav>
+  <header>
+    <h1>渲染图与 Blender 工程</h1>
+    <p>云台、手持 RID 终端与五寸、七寸高速机的柔光棚拍设计渲染。原图为 3840 × 2160，工程保留三维模型、材质、摄影机和布光。</p>
+  </header>
+  <section id="gimbal-handheld-corner" aria-labelledby="gimbal-title">
+    <h2 id="gimbal-title">云台与手持 RID 终端</h2>
+    <p>终端背面斜靠底座右前棱角，底边落地。柔和侧逆光、边缘轮廓光和接触阴影来自同一棚景。</p>
+    <img src="/yuntong-roadshow/projects/ams-asm/assets/render/gimbal-handheld-corner-studio.webp" width="2400" height="1350" alt="双机云台与斜靠底座右前棱角的手持 RID 终端">
+    <div class="downloads">
+      <a class="primary" href="https://github.com/66wyx/yuntong-roadshow/releases/download/studio-renders-2026-12-09/gimbal-handheld-corner-4k.png">下载 4K 原图</a>
+      <a href="https://github.com/66wyx/yuntong-roadshow/releases/download/studio-renders-2026-12-09/gimbal-handheld-corner.blend">下载 Blender 工程 · 398 MiB</a>
+    </div>
+    <p class="meta">原始装配与 ID-A1 终端的设计渲染，贴图已打包。工程使用 Blender 5.2.1。</p>
+  </section>
+  <section id="aircraft-soft-studio" aria-labelledby="aircraft-title">
+    <h2 id="aircraft-title">五寸与七寸高速机</h2>
+    <p>五寸机在左，机头朝左、插口朝下。七寸机在右，配高螺距双叶桨。双机以透明托座呈现，保留共同棚景中的反射与落影。</p>
+    <img src="/yuntong-roadshow/projects/ams-asm/assets/render/yuntong-05-07-soft-studio.webp" width="2400" height="1350" loading="lazy" alt="柔光棚拍中的五寸机与七寸机，五寸机朝左、七寸机朝右">
+    <div class="downloads">
+      <a class="primary" href="https://github.com/66wyx/yuntong-roadshow/releases/download/studio-renders-2026-12-09/yuntong-05-07-soft-studio-4k.png">下载 4K 无字原图</a>
+      <a href="https://github.com/66wyx/yuntong-roadshow/releases/download/studio-renders-2026-12-09/yuntong-05-07-soft-studio-title-4k.png">下载 4K 题字版</a>
+      <a href="https://github.com/66wyx/yuntong-roadshow/releases/download/studio-renders-2026-12-09/yuntong-05-07-soft-studio.blend">下载 Blender 工程 · 50 MiB</a>
+    </div>
+    <p class="meta">两型原始三维装配的设计渲染，工程使用 Blender 5.2.1，贴图已打包。</p>
+  </section>
+  <footer>
+    <p class="meta">资源按项目负责人授权公开。文件字节数与 SHA-256 可查看 <a href="https://github.com/66wyx/yuntong-roadshow/releases/download/studio-renders-2026-12-09/asset-manifest.json">资源清单</a> 与 <a href="https://github.com/66wyx/yuntong-roadshow/releases/download/studio-renders-2026-12-09/SHA256SUMS.txt">校验文件</a>。渲染制作于 2026 年 11 月，本次上传于 2026 年 12 月 9 日。</p>
+  </footer>
+</main>
+</body>
+</html>

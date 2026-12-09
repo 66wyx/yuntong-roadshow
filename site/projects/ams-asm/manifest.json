@@ -70,7 +70,9 @@
       "/yuntong-roadshow/projects/ams-asm/assets/media/diu-solicitation.webp",
       "/yuntong-roadshow/projects/ams-asm/assets/render/hero-studio-transparent.webp",
       "/yuntong-roadshow/projects/ams-asm/assets/render/hero-desert-wide.webp",
-      "/yuntong-roadshow/projects/ams-asm/assets/render/product-structure.webp"
+      "/yuntong-roadshow/projects/ams-asm/assets/render/product-structure.webp",
+      "/yuntong-roadshow/projects/ams-asm/assets/render/gimbal-handheld-corner-studio.webp",
+      "/yuntong-roadshow/projects/ams-asm/assets/render/yuntong-05-07-soft-studio.webp"
     ]
   },
   "chapters": [
@@ -858,37 +860,75 @@
       ],
       "gallery": [
         {
-          "id": "appearance-a",
-          "kind": "ai-concept",
+          "id": "gimbal-handheld-corner",
+          "kind": "blender-render",
           "label": {
-            "zh-CN": "A版外观",
-            "en-US": "Appearance A"
+            "zh-CN": "云台与手持终端",
+            "en-US": "Gimbal and handheld"
           },
           "stageLabel": {
-            "zh-CN": "产品设计渲染图",
-            "en-US": "Product design render"
+            "zh-CN": "柔光棚拍渲染",
+            "en-US": "Soft studio render"
           },
           "stageCaption": {
-            "zh-CN": "外观与材质设计",
-            "en-US": "Appearance and material design"
+            "zh-CN": "手持 RID 终端斜靠云台底座右前棱角，共享柔和侧逆光与一体棚景。",
+            "en-US": "Handheld RID terminal leaning against the front-right gimbal base corner in a continuous soft-lit studio."
           },
-          "asset": "/yuntong-roadshow/projects/ams-asm/assets/ai/selected/concept-a.webp",
+          "composition": "editorial",
+          "asset": "/yuntong-roadshow/projects/ams-asm/assets/render/gimbal-handheld-corner-studio.webp",
           "alt": {
-            "zh-CN": "用户选定的A版烟黑功能透明双机外观概念",
-            "en-US": "Owner-selected A concept with smoke-black translucent aircraft shells"
+            "zh-CN": "手持 RID 终端斜靠云台底座右前棱角，共享柔和侧逆光与一体棚景。",
+            "en-US": "Handheld RID terminal leaning against the front-right gimbal base corner in a continuous soft-lit studio."
           },
           "caption": {
-            "zh-CN": "用户选定的材质方向，内部细节示意，结构以CAD为准",
-            "en-US": "Selected material direction. Internal detail is illustrative; CAD defines the geometry."
+            "zh-CN": "手持 RID 终端斜靠云台底座右前棱角，共享柔和侧逆光与一体棚景。",
+            "en-US": "Handheld RID terminal leaning against the front-right gimbal base corner in a continuous soft-lit studio."
           },
-          "credit": "云瞳 / 渲染项目 AI 材质选型",
+          "credit": "云瞳 / 4K 原图与 Blender 工程下载",
           "source": {
-            "label": "rendering/selected-images.json — A版原图与交付副本哈希",
-            "date": "2026-10-05"
+            "label": "项目原始三维模型与 Blender Cycles 灯光场景",
+            "date": "2026-11-03",
+            "url": "https://66wyx.github.io/yuntong-roadshow/renders.html#gimbal-handheld-corner"
           },
           "authorization": {
             "basis": "owner-confirmed",
-            "date": "2026-10-13"
+            "date": "2026-12-09"
+          }
+        },
+        {
+          "id": "aircraft-soft-studio",
+          "kind": "blender-render",
+          "label": {
+            "zh-CN": "五寸与七寸双机",
+            "en-US": "05 and 07 aircraft"
+          },
+          "stageLabel": {
+            "zh-CN": "柔光棚拍渲染",
+            "en-US": "Soft studio render"
+          },
+          "stageCaption": {
+            "zh-CN": "五寸机在左，机头朝左、插口朝下；七寸机在右，采用高螺距双叶桨。",
+            "en-US": "The 05 is on the left with its nose pointing left and connector downward. The 07 uses high-pitch two-blade propellers."
+          },
+          "composition": "editorial",
+          "asset": "/yuntong-roadshow/projects/ams-asm/assets/render/yuntong-05-07-soft-studio.webp",
+          "alt": {
+            "zh-CN": "五寸机在左，机头朝左、插口朝下；七寸机在右，采用高螺距双叶桨。",
+            "en-US": "The 05 is on the left with its nose pointing left and connector downward. The 07 uses high-pitch two-blade propellers."
+          },
+          "caption": {
+            "zh-CN": "五寸机在左，机头朝左、插口朝下；七寸机在右，采用高螺距双叶桨。",
+            "en-US": "The 05 is on the left with its nose pointing left and connector downward. The 07 uses high-pitch two-blade propellers."
+          },
+          "credit": "云瞳 / 4K 原图与 Blender 工程下载",
+          "source": {
+            "label": "项目原始三维模型与 Blender Cycles 灯光场景",
+            "date": "2026-11-03",
+            "url": "https://66wyx.github.io/yuntong-roadshow/renders.html#aircraft-soft-studio"
+          },
+          "authorization": {
+            "basis": "owner-confirmed",
+            "date": "2026-12-09"
           }
         },
         {
@@ -1023,7 +1063,7 @@
           }
         }
       ],
-      "galleryDefaultId": "desert-scene"
+      "galleryDefaultId": "gimbal-handheld-corner"
     },
     {
       "id": "moat-progress",
